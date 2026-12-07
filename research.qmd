@@ -13,6 +13,10 @@ toc: false
 - **Variable selection in GPDMs using the information bottleneck method.** **Jesse St. Amand**, M. A. Giese. *NeurIPS 2023 Workshop: Information-Theoretic Principles in Cognitive Systems*, 2023.
 - **Reactive hand movements from arm kinematics and EMG signals based on hierarchical Gaussian process dynamical models.** N. Taubert, **Jesse St. Amand**, P. Kumar, L. Gizzi, M. A. Giese. *ICANN 2020*, LNCS 12396, 127–140, 2020.
 
+## Talks and posters
+
+- **Self-generated text recognition: Quality heuristics, cross-task transfer, and downstream bias in LLM evaluation.** Poster, *Conference on Language Modeling (COLM)*, 2026.
+
 ## In progress
 
 - **Privileged access, self-evaluation, and consciousness in humans and AI.** Manuscript in preparation.
