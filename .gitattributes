@@ -1,0 +1,8 @@
+# Consistent line endings between Windows and WSL
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.pdf binary

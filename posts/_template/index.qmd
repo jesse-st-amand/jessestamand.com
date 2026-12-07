@@ -1,0 +1,51 @@
+---
+title: __TITLE__
+description: "One-sentence summary. Shown in post lists, the RSS feed, and link previews."
+date: __DATE__
+# date-modified: YYYY-MM-DD   # set this when you make a substantive revision
+categories: [ai-safety]       # use any of: ai-safety, consciousness, ai-welfare
+draft: true                   # delete this line when the post is ready to publish
+# image: figure.webp          # preview image for post lists and social cards
+
+# Uncomment once Rogue Scholar has issued a DOI for this post:
+# citation:
+#   url: https://jessestamand.com/posts/__SLUG__/
+#   doi: "10.XXXXX/XXXXX"
+
+# Uncomment after crossposting, so readers can find the discussion:
+# other-links:
+#   - text: Discuss on LessWrong
+#     href: https://www.lesswrong.com/posts/...
+#   - text: Discuss on the EA Forum
+#     href: https://forum.effectivealtruism.org/posts/...
+---
+
+Write the post here. A few things that work well on the site and survive crossposting:
+
+- Footnotes.[^1]
+- Inline math like $p(\text{self} \mid x)$ and display math:
+
+$$
+\mathrm{AUROC} = P\big(s(x_{\text{self}}) > s(x_{\text{other}})\big)
+$$
+
+- Citations from `references.bib` in the project folder, e.g. [@chalmers1995facing].
+- Figures saved in this folder (prefer `.svg` or `.webp`, under ~300 KB):
+
+![Caption for the figure.](figure.svg){fig-alt="Describe the figure for screen readers."}
+
+[^1]: Footnotes appear in the margin on wide screens.
+
+## References
+
+::: {#refs}
+:::
+
+<!--
+When you revise the post after publishing, keep a short dated log.
+The `.appendix` class moves it to the end, next to "Reuse" and "Citation".
+
+## Revision history {.appendix}
+
+- YYYY-MM-DD: What changed and why.
+-->

@@ -1,0 +1,21 @@
+---
+title: "Research"
+description: "Papers, preprints, and talks."
+toc: false
+---
+
+## Papers and preprints
+
+- **Self-generated text recognition: Quality heuristics, cross-task transfer, and downstream bias in LLM evaluation.** **Jesse St. Amand**, C. Canavan, S. Imran, J. Hewson, A. Lutz, S. Feng, P. Radmard, L. Wells. *Conference on Language Modeling (COLM)*, 2026.
+  [arXiv](https://arxiv.org/abs/2608.26159)
+- **Single-example learning in a mixture of GPDMs with latent geometries.** **Jesse St. Amand**, L. Gizzi, M. A. Giese. Preprint, 2025.
+  [arXiv](https://arxiv.org/abs/2506.14563)
+- **Variable selection in GPDMs using the information bottleneck method.** **Jesse St. Amand**, M. A. Giese. *NeurIPS 2023 Workshop: Information-Theoretic Principles in Cognitive Systems*, 2023.
+- **Reactive hand movements from arm kinematics and EMG signals based on hierarchical Gaussian process dynamical models.** N. Taubert, **Jesse St. Amand**, P. Kumar, L. Gizzi, M. A. Giese. *ICANN 2020*, LNCS 12396, 127–140, 2020.
+
+## In progress
+
+- **Privileged access, self-evaluation, and consciousness in humans and AI.** Manuscript in preparation.
+- **The epistemic and ethical stakes of AI self-reports.** Essay.
+
+For a complete list, see my [ORCID record](https://orcid.org/0009-0005-8569-5474) or [Google Scholar profile](https://scholar.google.com/citations?user=6y7FWEgAAAAJ&hl=en).

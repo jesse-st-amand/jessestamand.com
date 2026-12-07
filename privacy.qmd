@@ -1,0 +1,20 @@
+---
+title: "Privacy"
+toc: false
+search: false
+---
+
+
+## Datenschutzerklärung / Privacy notice
+
+**Controller:** Jesse St. Amand, see [Impressum](impressum.qmd).
+
+**What this site collects.** This is a static website. It sets no cookies, uses no analytics or tracking, and loads no fonts from third-party servers.
+
+**Math rendering.** Pages that contain mathematical formulas load the MathJax library from the jsDelivr content delivery network, which receives your IP address when the script is fetched (Art. 6(1)(f) GDPR). jsDelivr's privacy policy: <https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net>.
+
+**Hosting.** The site is served by Cloudflare, Inc. When you visit, Cloudflare processes technical data such as your IP address, browser type, and the requested page in order to deliver the site and protect it against attacks (Art. 6(1)(f) GDPR). Cloudflare's privacy policy: <https://www.cloudflare.com/privacypolicy/>.
+
+**External links.** Pages link to external sites such as GitHub, ORCID, LessWrong, and the EA Forum. Their own privacy policies apply once you follow a link.
+
+**Your rights.** You have the right to access, correct, delete, or restrict processing of your personal data, to object to processing, and to lodge a complaint with a supervisory authority (in Baden-Württemberg: the Landesbeauftragte für den Datenschutz und die Informationsfreiheit). Contact me at the address in the Impressum.

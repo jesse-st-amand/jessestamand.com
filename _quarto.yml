@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/*/index.qmd"
+    - "!posts/_template/"
+
+website:
+  title: "Jesse St. Amand"
+  description: "Essays and research notes on AI safety, consciousness (biological and artificial), and AI welfare."
+  site-url: "https://jessestamand.com"
+  # TODO: replace jesse-st-amand once the repository exists
+  repo-url: "https://github.com/jesse-st-amand/jessestamand.com"
+  repo-actions: [source, issue]
+  favicon: assets/favicon.svg
+  draft-mode: gone
+  back-to-top-navigation: true
+  open-graph: true
+  twitter-card: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - href: posts.qmd
+        text: Writing
+      - href: research.qmd
+        text: Research
+    right:
+      - icon: rss
+        href: posts.xml
+        aria-label: RSS feed
+      - icon: github
+        href: "https://github.com/jesse-st-amand"
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Jesse St. Amand · Text licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    right:
+      - text: Impressum
+        href: impressum.qmd
+      - text: Privacy
+        href: privacy.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/site.scss]
+      dark: [darkly, styles/site.scss]
+    include-after-body: _includes/post-history.html
+    smooth-scroll: true
+    link-external-newwindow: false
+
+execute:
+  # Code in posts runs on your machine; results are saved in _freeze/
+  # (commit that folder) so the GitHub build never needs Python.
+  freeze: auto

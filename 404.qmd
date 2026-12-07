@@ -1,0 +1,8 @@
+---
+title: "Page not found"
+toc: false
+search: false
+---
+
+This page doesn't exist, or it may have moved.
+Try the [list of all posts](/posts.html) or the search in the top bar.

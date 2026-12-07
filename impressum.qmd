@@ -1,0 +1,25 @@
+---
+title: "Impressum"
+toc: false
+search: false
+---
+
+**Angaben gemäß § 5 DDG**
+
+Jesse St. Amand\
+c/o MDC#3002\
+Welserstraße 3\
+87463 Dietmannsried\
+Deutschland
+
+**Kontakt**
+
+E-Mail: <jds@jessestamand.com>
+
+**Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV**
+
+Jesse St. Amand, Anschrift wie oben.
+
+---
+
+*English:* This site is run by Jesse St. Amand, c/o MDC#3002, Welserstraße 3, 87463 Dietmannsried, Germany. Contact: <jds@jessestamand.com>.

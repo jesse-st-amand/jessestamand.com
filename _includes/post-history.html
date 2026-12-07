@@ -1,0 +1,28 @@
+<script>
+// Adds a "Revision history" link to the appendix of each post, pointing to
+// the post's public edit history on GitHub.
+(function () {
+  var repo = "https://github.com/jesse-st-amand/jessestamand.com";
+  var match = window.location.pathname.match(/^\/posts\/([^\/]+)(\/|\/index\.html)?$/);
+  if (!match) return;
+  var appendix = document.getElementById("quarto-appendix");
+  if (!appendix) return;
+
+  var section = document.createElement("section");
+  section.className = "quarto-appendix-contents";
+  var heading = document.createElement("h2");
+  heading.className = "anchored quarto-appendix-heading";
+  heading.textContent = "Edit history";
+  var body = document.createElement("div");
+  body.className = "quarto-appendix-contents";
+  var link = document.createElement("a");
+  link.href = repo + "/commits/main/posts/" + match[1] + "/index.qmd";
+  link.textContent = "every change to this post, with dates, on GitHub";
+  body.appendChild(document.createTextNode("See "));
+  body.appendChild(link);
+  body.appendChild(document.createTextNode("."));
+  section.appendChild(heading);
+  section.appendChild(body);
+  appendix.appendChild(section);
+})();
+</script>

@@ -1,0 +1,18 @@
+// Cloudflare deployment settings. The GitHub workflow runs `wrangler deploy`,
+// which uploads the rendered site in _site/ as static assets.
+{
+  "name": "jessestamand-com",
+  "compatibility_date": "2026-09-15",
+  "assets": {
+    "directory": "./_site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Serves the site at the bare domain; Cloudflare creates the DNS record
+  // and HTTPS certificate on first deploy.
+  "routes": [
+    { "pattern": "jessestamand.com", "custom_domain": true }
+  ],
+  // Don't also publish a copy at *.workers.dev.
+  "workers_dev": false
+}

@@ -1,0 +1,21 @@
+# Rendered output (built by GitHub Actions)
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# Keep /_freeze/ committed: it stores results of code in posts.
+
+# Local tools
+/.wrangler/
+/node_modules/
+__pycache__/
+.venv/
+
+# Forum-ready copies made by scripts/crosspost.py
+/crosspost/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

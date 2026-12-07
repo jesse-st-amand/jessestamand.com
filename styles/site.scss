@@ -1,0 +1,47 @@
+/*-- scss:defaults --*/
+
+// System fonts only: no Google Fonts, so no visitor data goes to third parties.
+// ($web-font-path: false stops the Bootswatch themes from importing them.)
+$web-font-path: false;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+$font-family-monospace: ui-monospace, "SFMono-Regular", "Cascadia Code", Menlo, Consolas, monospace;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+
+/*-- scss:rules --*/
+
+// Keep navigation, listings, and metadata in the sans-serif face.
+.navbar,
+.quarto-listing,
+.quarto-title-meta,
+.quarto-appendix-heading,
+.nav-footer,
+#TOC,
+.sidebar,
+figcaption {
+  font-family: $font-family-sans-serif;
+}
+
+.quarto-title .subtitle {
+  font-family: $font-family-sans-serif;
+  font-size: 1.1rem;
+  opacity: 0.75;
+}
+
+.home-links {
+  font-family: $font-family-sans-serif;
+  margin: 1.25rem 0 2rem;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+blockquote {
+  font-style: italic;
+}

@@ -1,0 +1,42 @@
+---
+title: "Example post: how a post is put together"
+description: "A draft that shows the formatting this site supports. It stays hidden until you remove `draft: true`; delete this folder once you've published a real post."
+date: 2026-09-15
+categories: [ai-safety]
+draft: true
+---
+
+This draft is a working example. Open it next to the rendered page (`quarto preview`) to see how each piece looks.
+
+## Text, footnotes and math
+
+Self-generated text recognition asks whether a model can tell its own outputs apart from those of other models or humans.[^sgtr]
+Prior work found that LLM evaluators both recognize and favor their own generations [@panickssery2024llm].
+
+[^sgtr]: Footnotes render in the margin on wide screens and at the bottom on phones.
+
+A simple way to summarize recognition performance is the probability that a self-written text receives a higher score than another text:
+
+$$
+\mathrm{AUROC} = P\big(s(x_{\text{self}}) > s(x_{\text{other}})\big)
+$$
+
+Inline math works too: $s: \mathcal{X} \to \mathbb{R}$.
+
+## Figures
+
+![A placeholder diagram. Save real figures as `.svg` or `.webp` in the post's folder.](figure.svg){fig-alt="Two boxes labelled Input and Output, connected by an arrow."}
+
+## Citations
+
+Chalmers separates the "easy" problems of explaining cognitive functions from the "hard" problem of explaining why any of it is accompanied by experience [@chalmers1995facing].
+Citations come from `references.bib` in the project folder, and the reference list is generated below.
+
+## References
+
+::: {#refs}
+:::
+
+## Revision history {.appendix}
+
+- 2026-09-15: First draft.

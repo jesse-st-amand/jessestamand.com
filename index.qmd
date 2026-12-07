@@ -1,0 +1,36 @@
+---
+title: "Jesse St. Amand"
+subtitle: "Independent AI safety researcher · Tübingen"
+title-block-banner: false
+toc: false
+listing:
+  id: recent-posts
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  max-items: 5
+  fields: [date, title, description, categories, reading-time]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  feed: false
+---
+
+<!-- TODO: edit this bio in your own words -->
+
+I work on questions at the intersection of AI safety, consciousness, and AI welfare.
+My empirical research asks whether large language models can recognize text they generated themselves, and what that ability means for evaluation, oversight, and model self-knowledge.
+Alongside that, I write conceptual pieces on consciousness in biological and artificial systems.
+
+I hold a PhD in Computer Science from the University of Tübingen, with a background in neuroscience and cognitive science.
+
+::: {.home-links}
+[Writing](posts.qmd) · [Research](research.qmd) · [ORCID](https://orcid.org/0009-0005-8569-5474) · [Google Scholar](https://scholar.google.com/citations?user=6y7FWEgAAAAJ&hl=en) · [GitHub](https://github.com/jesse-st-amand) · [RSS](posts.xml)
+:::
+
+## Recent writing
+
+::: {#recent-posts}
+:::
+
+[All posts →](posts.qmd)

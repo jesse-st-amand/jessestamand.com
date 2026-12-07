@@ -1,0 +1,19 @@
+---
+title: "Writing"
+description: "Essays and research notes on AI safety, consciousness, and AI welfare."
+toc: false
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, description, categories, reading-time]
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  feed:
+    type: full
+    title: "Jesse St. Amand — Writing"
+    # One extra feed per category (posts-ai-safety.xml, ...), e.g. for
+    # connecting only safety posts to LessWrong.
+    categories: [ai-safety, consciousness, ai-welfare]
+---

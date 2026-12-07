@@ -1,0 +1,24 @@
+# Settings shared by every post in this folder.
+author:
+  - name:
+      given: Jesse
+      family: St. Amand
+    url: https://jessestamand.com
+    orcid: 0009-0005-8569-5474
+    affiliations:
+      - name: Independent researcher
+        city: Tübingen
+        country: Germany
+
+# Reuse + citation appendix, and metadata for Google Scholar / Zotero.
+license: "CC BY"
+citation: true
+google-scholar: true
+
+date-format: long
+toc: true
+toc-title: "Contents"
+title-block-banner: false
+reference-location: margin
+code-fold: true
+fig-cap-location: bottom
